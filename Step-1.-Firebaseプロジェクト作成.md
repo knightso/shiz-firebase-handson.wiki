@@ -17,6 +17,32 @@ Googleアナリティクスは本ハンズオンでは使わないですが、�
 
 アプリのニックネーム（任意）を入力、「このアプリのFirebase Hostingも設定します」をチェックして、「アプリを登録」ボタンをクリック。
 
+「Firebase SDKの追加」は、後の手順で自動で行われるので不要です。
+
+「Firebase CLIのインストール」は、Cloud Shellを使用する場合は環境にインストール済なので不要です。ローカルで開発したい方は各自行ってください。
+
+Firebaseにログイン
+
+`firebase login --no-localhost`
+※Cloud Shellの場合は--no-localhostが必要です。
+
+Firebase初期化
+
+`firebase init`
+
+下記を選択
+* Firestore
+* Hosting
+* Storage
+* Emulators
+
+プロジェクトを選択→「Use an existing project」→先の手順で作成済プロジェクトを選択
+
+
+
+
+
+
 
 
 
