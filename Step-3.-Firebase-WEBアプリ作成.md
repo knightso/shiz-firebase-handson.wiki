@@ -15,10 +15,21 @@ firebaseコマンドラインツールを利用してFirebase WEBアプリの雛
 
 「Firebase CLIのインストール」は、Cloud Shellを使用する場合は環境にインストール済なので不要です。ローカルで開発したい方は各自行ってください。
 
-Firebaseにログイン
+## アプリディレクトリ の作成
+
+Cloud Shellターミナル上で作業します。
+
+`mkdir shiz-firebase-handson` ※ディレクトリ名は任意です。
+
+`cd shiz-firebase-handson` 
+
+## Firebaseにログイン
 
 `firebase login --no-localhost`  
 ※--no-localhostはCloud Shell上での実行に必要です。ローカルでは通常不要です。
+
+表示された認証URLにブラウザでアクセスしてGoogle認証を行い、取得した認証コードをターミナルに入力（ペースト）します。  
+「Success! Logged in as <mail address>」と表示されれば成功です。
 
 Firebase初期化
 
@@ -32,7 +43,7 @@ Firebase初期化
 
 プロジェクトを選択→「Use an existing project」→先の手順で作成済プロジェクトを選択。
 
-以降の質問には全てデフォルト（Enter打つだけ）を設定。
+以降の質問には全てデフォルト（Enter打つだけ）を設定。EmulatorsはFirestore、Hosting、Pubsubをセットアップしてください。  
 
 「Firebase initialization complete!」と表示されればアプリ初期化完了。
 
