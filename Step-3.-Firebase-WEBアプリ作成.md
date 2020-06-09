@@ -17,8 +17,9 @@ firebaseコマンドラインツールを利用してFirebase WEBアプリの雛
 
 Firebaseにログイン
 
-`firebase login --no-localhost`
-※Cloud Shellの場合は--no-localhostが必要です。
+`firebase login --no-localhost`  
+※Cloud Shellの場合は--no-localhostが必要です。  
+※プロジェクト選択済で起動したCloud Shellの場合はそもそも不要（？）  
 
 Firebase初期化
 
