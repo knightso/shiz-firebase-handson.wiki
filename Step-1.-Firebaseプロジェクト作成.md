@@ -24,6 +24,16 @@ Googleアナリティクスは本ハンズオンでは使わないですが、�
 
 「Cloud Firestoreのロケーション」に「asia-northeast1（東京）」を選択し、「完了」をクリック。
 
+## Storage初期化
+
+左メニュー「開発」→「Storage」をクリック。
+
+![スクリーンショット 2020-06-09 9 50 42](https://user-images.githubusercontent.com/3641638/84094040-c9463980-aa36-11ea-9336-487410978d8e.png)
+
+「始める」をクリック。
+
+セキュリティルール、ロケーションを確認後、「完了」をクリック。  
+※ロケーションはFirestoreで初期化済の為asia-northeast1で変更負荷となっているはず
 
 ## WEBアプリの開始
 
