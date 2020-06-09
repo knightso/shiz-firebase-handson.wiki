@@ -31,7 +31,19 @@ Firebase初期化
 * Storage
 * Emulators
 
-プロジェクトを選択→「Use an existing project」→先の手順で作成済プロジェクトを選択
+プロジェクトを選択→「Use an existing project」→先の手順で作成済プロジェクトを選択。
+
+以降の質問には全てデフォルト（Enter打つだけ）を設定。
+
+「Firebase initialization complete!」と表示されればアプリ初期化完了。
+
+## デプロイ
+
+Firebase Hostingにアプリをデプロイします。
+
+`firebase deploy`
+
+ブラウザで `https://<プロジェクトID>.web.app/` でアクセスして、Welcomeページが表示されれば成功。
 
 
 
