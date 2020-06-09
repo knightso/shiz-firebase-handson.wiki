@@ -11,8 +11,6 @@
 
 Googleアナリティクスは本ハンズオンでは使わないですが、特に有効にしておいても構いません。
 
-![スクリーンショット 2020-06-08 15 51 23](https://user-images.githubusercontent.com/3641638/84000671-0d3a2f80-a9a0-11ea-9cc6-1e63c2190572.png)
-
 ## Firestore初期化
 
 左メニュー「開発」→「Database」を選択。
@@ -28,6 +26,8 @@ Googleアナリティクスは本ハンズオンでは使わないですが、�
 
 
 ## WEBアプリの開始
+
+![スクリーンショット 2020-06-08 15 51 23](https://user-images.githubusercontent.com/3641638/84000671-0d3a2f80-a9a0-11ea-9cc6-1e63c2190572.png)
 
 「WEB」のアプリ開始ボタンをクリック。
 
