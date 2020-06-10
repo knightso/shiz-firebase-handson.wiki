@@ -4,3 +4,16 @@ Firebase Authenticationには大きく分けて `FirebaseUI Auth` と `Firebase 
 
 https://github.com/firebase/firebaseui-web
 
+## 準備
+
+Firebaseコンソール左メニューから「開発」→「Authentiation」を選択、「Sign-in method」タブを開きます。
+
+ログインプロバイダから利用したいものを有効にします。
+
+![スクリーンショット 2020-06-10 15 39 23](https://user-images.githubusercontent.com/3641638/84235674-3807bd80-ab31-11ea-8dd6-4c1d68854bcf.png)
+
+本ハンズオンでは下記を有効にしておきます。
+
+* メール/パスワード
+* Google
+
