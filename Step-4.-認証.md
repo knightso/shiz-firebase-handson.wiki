@@ -19,8 +19,8 @@ Firebaseコンソール左メニューから「開発」→「Authentiation」�
 
 ## アプリ修正
 
-[commit:Step 4. Authentication](https://github.com/knightso/shiz-firebase-handson/commit/bbbe4bb6d76ab3e80064c08149d13323692b4990)
+[commit:Step 4. Authentication](https://github.com/knightso/shiz-firebase-handson/commit/d4aac6871b899070017e3c34aa0ad243af9bbc53)
 
 ### public/index.html
 
-[diff](https://github.com/knightso/shiz-firebase-handson/commit/bbbe4bb6d76ab3e80064c08149d13323692b4990#diff-528c3923d718a8860f5d8c05c3931c55)
+[diff](https://github.com/knightso/shiz-firebase-handson/commit/d4aac6871b899070017e3c34aa0ad243af9bbc53#diff-528c3923d718a8860f5d8c05c3931c55)
