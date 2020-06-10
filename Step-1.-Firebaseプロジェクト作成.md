@@ -1,4 +1,5 @@
-[Firebaseコンソール](https://console.firebase.google.com/)
+Firebaseコンソールに移動。
+https://console.firebase.google.com/
 
 ## プロジェクト作成
 
