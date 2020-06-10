@@ -17,3 +17,10 @@ Firebaseコンソール左メニューから「開発」→「Authentiation」�
 * メール/パスワード
 * Google
 
+## アプリ修正
+
+[commit:Step 4. Authentication](https://github.com/knightso/shiz-firebase-handson/commit/bbbe4bb6d76ab3e80064c08149d13323692b4990)
+
+### public/index.html
+
+[diff](https://github.com/knightso/shiz-firebase-handson/commit/bbbe4bb6d76ab3e80064c08149d13323692b4990#diff-528c3923d718a8860f5d8c05c3931c55)
