@@ -24,3 +24,7 @@ Firebaseコンソール左メニューから「開発」→「Authentiation」�
 ### public/index.html
 
 [diff](https://github.com/knightso/shiz-firebase-handson/commit/d4aac6871b899070017e3c34aa0ad243af9bbc53#diff-528c3923d718a8860f5d8c05c3931c55)
+
+### public/auth.js
+
+[diff](https://github.com/knightso/shiz-firebase-handson/commit/d4aac6871b899070017e3c34aa0ad243af9bbc53#diff-5df76799768e8d1793c7ac971e42f653)
