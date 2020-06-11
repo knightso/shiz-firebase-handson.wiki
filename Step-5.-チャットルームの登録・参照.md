@@ -31,6 +31,8 @@ testと同様の構造で任意の値でroomsドキュメントを数件追加�
 
 ## アプリ修正
 
+[Step 5. Rooms](https://github.com/knightso/shiz-firebase-handson/commit/59e0406113264c2e2ef13f688e7911a4522ee636)
+
 ### public/index.html
 
 注：firebase initで生成されたindex.htmlのscriptタグを一部修正する必要があります。
@@ -39,8 +41,15 @@ testと同様の構造で任意の値でroomsドキュメントを数件追加�
 ↓  
 `<script defer src="/__/firebase/7.15.0/firebase-firestore.js"></script>`
 
+[diff](https://github.com/knightso/shiz-firebase-handson/commit/59e0406113264c2e2ef13f688e7911a4522ee636?diff=split#diff-528c3923d718a8860f5d8c05c3931c55)
 
+### public/app.js
 
+[diff](https://github.com/knightso/shiz-firebase-handson/commit/59e0406113264c2e2ef13f688e7911a4522ee636?diff=split#diff-4fb0e45f4ba6881335591c2d8331b72b)
+
+### public/auth.js
+
+[diff](https://github.com/knightso/shiz-firebase-handson/commit/59e0406113264c2e2ef13f688e7911a4522ee636#diff-5df76799768e8d1793c7ac971e42f653)
 
 ## FYI
 
