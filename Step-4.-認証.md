@@ -38,4 +38,5 @@ Firebaseコンソール左メニュー「開発」→「Authentication」を選�
 「承認済みドメイン」に、Cloud Shellから起動したウェブプレビューURLのドメインを追加。  
 （例： 5000-dot-12345678-dot-devshell.appspot.com）
 
+![スクリーンショット 2020-06-11 9 27 35](https://user-images.githubusercontent.com/3641638/84331699-da718080-abc5-11ea-8f32-770256a437ee.png)
 
