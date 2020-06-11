@@ -28,3 +28,14 @@ Firebaseコンソール左メニューから「開発」→「Authentiation」�
 ### public/auth.js
 
 [diff](https://github.com/knightso/shiz-firebase-handson/commit/d4aac6871b899070017e3c34aa0ad243af9bbc53#diff-5df76799768e8d1793c7ac971e42f653)
+
+## 注意：Cloud Shell上ローカルサーバーでのテスト
+
+認証を含むアプリをCloud Shell上ローカルサーバーでテストをする際は、下記手順が必要になります。
+
+Firebaseコンソール左メニュー「開発」→「Authentication」を選択、「Sign-in method」タブを選択。
+
+「承認済みドメイン」に、Cloud Shellから起動したウェブプレビューURLのドメインを追加。  
+（例： 5000-dot-12345678-dot-devshell.appspot.com）
+
+
