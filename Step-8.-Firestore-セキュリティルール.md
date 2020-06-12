@@ -16,7 +16,9 @@ Firestoreコンソール左メニュー「開発」→「Database」を選択し
 
 roomsドキュメントのlist、messagesドキュメントのcreate, listに「ログインしているユーザーのみ」という制約を付与します。
 
-TODO: file
+## Commit
+
+[Step 8. Security Rules](https://github.com/knightso/shiz-firebase-handson/commit/b2b9af76011892efb248a7b175bbd0002601cc14)
 
 ## セキュリティルールデプロイ
 
@@ -28,6 +30,3 @@ firebase deploy --only firestore:rules
 
 Firebaseコンソールでセキュリティルールが更新されていることを確認してください。  
 さらに、冒頭の不正ドキュメント追加スクリプトを再度試して見て下さい。
-
-## FYI
-
