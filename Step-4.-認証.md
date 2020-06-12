@@ -18,17 +18,13 @@ Firebaseコンソール左メニューから「開発」→「Authentiation」�
 * Google
 * 匿名
 
-## アプリ修正
+## Commit
 
-[Step 4. Authentication](https://github.com/knightso/shiz-firebase-handson/commit/d4aac6871b899070017e3c34aa0ad243af9bbc53)
+[Step 4. Authentication](https://github.com/knightso/shiz-firebase-handson/commit/a1eeef245948a43de61c5c6096ecc102fc5c8b5f)
 
-### public/index.html
+[public/index.html](https://github.com/knightso/shiz-firebase-handson/commit/a1eeef245948a43de61c5c6096ecc102fc5c8b5f#diff-528c3923d718a8860f5d8c05c3931c55)
 
-[diff](https://github.com/knightso/shiz-firebase-handson/commit/d4aac6871b899070017e3c34aa0ad243af9bbc53#diff-528c3923d718a8860f5d8c05c3931c55)
-
-### public/auth.js
-
-[diff](https://github.com/knightso/shiz-firebase-handson/commit/d4aac6871b899070017e3c34aa0ad243af9bbc53#diff-5df76799768e8d1793c7ac971e42f653)
+[public/auth.js](https://github.com/knightso/shiz-firebase-handson/commit/a1eeef245948a43de61c5c6096ecc102fc5c8b5f#diff-5df76799768e8d1793c7ac971e42f653)
 
 ## 注意：Cloud Shell上ローカルサーバーでのテスト
 
