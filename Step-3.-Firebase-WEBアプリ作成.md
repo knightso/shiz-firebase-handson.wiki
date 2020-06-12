@@ -47,6 +47,10 @@ Firebase初期化
 
 「Firebase initialization complete!」と表示されればアプリ初期化完了。
 
+## Commit
+
+[Step 3. Creating WEB App](https://github.com/knightso/shiz-firebase-handson/commit/344c0c4e8238ae4777ec56c15778bf2472db74ca)
+
 ## デプロイ
 
 Firebase Hostingにアプリをデプロイします。
@@ -66,10 +70,6 @@ Firebase Hostingにアプリをデプロイします。
 Cloud Shell上で起動した場合は、Cloud Shell右上の「ウェブでプレビュー」アイコンをクリックすると確認出来ます。5000ポートを指定するのを忘れないでください。
 
 ![スクリーンショット 2020-06-09 15 35 43](https://user-images.githubusercontent.com/3641638/84114448-52756480-aa67-11ea-9298-63b4eb260f56.png)
-
-## Commit
-
-[Step 3. Creating WEB App](https://github.com/knightso/shiz-firebase-handson/commit/344c0c4e8238ae4777ec56c15778bf2472db74ca)
 
 
 
