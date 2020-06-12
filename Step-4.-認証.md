@@ -10,12 +10,13 @@ Firebaseコンソール左メニューから「開発」→「Authentiation」�
 
 ログインプロバイダから利用したいものを有効にします。
 
-![スクリーンショット 2020-06-10 15 39 23](https://user-images.githubusercontent.com/3641638/84235674-3807bd80-ab31-11ea-8dd6-4c1d68854bcf.png)
+![スクリーンショット 2020-06-12 16 47 58](https://user-images.githubusercontent.com/3641638/84478621-99b05f00-accc-11ea-96d8-762aa6bcfd6c.png)
 
 本ハンズオンでは下記を有効にしておきます。
 
 * メール/パスワード
 * Google
+* 匿名
 
 ## アプリ修正
 
