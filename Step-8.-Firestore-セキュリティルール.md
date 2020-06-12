@@ -12,13 +12,16 @@ Firestoreコンソールの「Database」を確認すると、testコレクシ�
 Firestoreコンソール左メニュー「開発」→「Database」を選択しルールタブを開くと、セキュリティルールが確認出来ます。  
 現在Step3で設定した通り30日間無条件にアクセス許可されている状態です。
 
-## セキュリティルール
+本Stepではセキュリティルールという仕組みを利用して、Firestoreアクセスに制限を付与します。
 
-roomsドキュメントのlist、messagesドキュメントのcreate, listに「ログインしているユーザーのみ」という制約を付与します。
+## FYI
+
+[セキュリティルール](https://firebase.google.com/docs/firestore/security/get-started?hl=ja)
 
 ## Commit
 
 [Step 8. Security Rules](https://github.com/knightso/shiz-firebase-handson/commit/b2b9af76011892efb248a7b175bbd0002601cc14)
+
 
 ## セキュリティルールデプロイ
 
