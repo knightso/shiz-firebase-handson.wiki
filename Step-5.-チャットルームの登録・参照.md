@@ -4,6 +4,8 @@ Firestoreにチャットルームを保存して、プルダウンで選択で�
 
 [Cloud Firestore データモデル](https://firebase.google.com/docs/firestore/data-model?hl=ja)
 
+[Cloud Firestore でデータを取得する](https://firebase.google.com/docs/firestore/query-data/get-data?hl=ja)
+
 ## チャットルームドキュメント保存
 
 チャットルームドキュメントの登録は、本StepではFirestoreコンソールから直接行います。
