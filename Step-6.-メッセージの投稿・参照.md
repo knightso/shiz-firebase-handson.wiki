@@ -1,8 +1,10 @@
-本StepではRoomに対するメッセージの投稿・参照機能を追加します。
+Roomに対するメッセージの投稿・参照機能を追加します。
 
 Firestoreのroomsコレクションにmessagesサブコレクションを追加し、そこにメッセージドキュメントを追加していきます。
 
-メッセージドキュメントの構造は下記の通りです。
+[Cloud Firestore にデータを追加する](https://firebase.google.com/docs/firestore/manage-data/add-data?hl=ja)
+
+## メッセージドキュメントの構造
 
 コレクション: `rooms/<room ID>/messages`  
 フィールド:  
