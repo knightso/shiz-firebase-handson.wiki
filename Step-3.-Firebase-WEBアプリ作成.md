@@ -69,8 +69,6 @@ Cloud Shell上で起動した場合は、Cloud Shell右上の「ウェブでプ�
 
 ## Commit
 
-firebase initで生成したプロジェクトほぼそのままです（若干コード整形かけています）。
-
 [Step 3. Creating WEB App](https://github.com/knightso/shiz-firebase-handson/commit/344c0c4e8238ae4777ec56c15778bf2472db74ca)
 
 
