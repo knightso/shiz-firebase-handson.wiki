@@ -1,5 +1,7 @@
 Firestoreにチャットルームを保存して、プルダウンで選択できる様にします。
 
+## FYI
+
 [Cloud Firestoreとは](https://firebase.google.com/products/firestore?hl=ja)
 
 [Cloud Firestoreドキュメント](https://firebase.google.com/docs/firestore?hl=ja)
