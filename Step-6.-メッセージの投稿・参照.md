@@ -12,10 +12,8 @@ Firestoreのroomsコレクションにmessagesサブコレクションを追加�
 * text: 投稿テキスト
 * createdAt: 投稿日
 
-## アプリ修正
+## Commits
 
-
-
-## FYI
+[Step 6. Messages](https://github.com/knightso/shiz-firebase-handson/commit/1db929e9c8ed1e1fda2e12716bfafc4601ad411d)
 
 
