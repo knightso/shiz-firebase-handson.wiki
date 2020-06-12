@@ -1,5 +1,7 @@
 Firestoreにチャットルームを保存して、プルダウンで選択できる様にします。
 
+[Cloud Firestore データモデル](https://firebase.google.com/docs/firestore/data-model?hl=ja)
+
 ## チャットルームドキュメント保存
 
 チャットルームドキュメントの登録は、本StepではFirestoreコンソールから直接行います。
@@ -29,29 +31,12 @@ testと同様の構造で任意の値でroomsドキュメントを数件追加�
 
 ![スクリーンショット 2020-06-11 10 13 32](https://user-images.githubusercontent.com/3641638/84339410-5a551600-abd9-11ea-9635-e0ae9fad6a23.png)
 
-## アプリ修正
+## Commit
 
-[Step 5. Rooms](https://github.com/knightso/shiz-firebase-handson/commit/59e0406113264c2e2ef13f688e7911a4522ee636)
+[Step 5. Rooms](https://github.com/knightso/shiz-firebase-handson/commit/2d1047884686921645ad439499694d7356fa6d50)
 
-### public/index.html
+[public/index.html](https://github.com/knightso/shiz-firebase-handson/commit/2d1047884686921645ad439499694d7356fa6d50#diff-528c3923d718a8860f5d8c05c3931c55)
 
-注：firebase initで生成されたindex.htmlのscriptタグを一部修正する必要があります。
+[public/app.js](https://github.com/knightso/shiz-firebase-handson/commit/2d1047884686921645ad439499694d7356fa6d50#diff-4fb0e45f4ba6881335591c2d8331b72b)
 
-`<script defer src="/__/firebase/7.15.0/firebase-database.js"></script>`  
-↓  
-`<script defer src="/__/firebase/7.15.0/firebase-firestore.js"></script>`
-
-[diff](https://github.com/knightso/shiz-firebase-handson/commit/59e0406113264c2e2ef13f688e7911a4522ee636?diff=split#diff-528c3923d718a8860f5d8c05c3931c55)
-
-### public/app.js
-
-[diff](https://github.com/knightso/shiz-firebase-handson/commit/59e0406113264c2e2ef13f688e7911a4522ee636?diff=split#diff-4fb0e45f4ba6881335591c2d8331b72b)
-
-### public/auth.js
-
-[diff](https://github.com/knightso/shiz-firebase-handson/commit/59e0406113264c2e2ef13f688e7911a4522ee636#diff-5df76799768e8d1793c7ac971e42f653)
-
-## FYI
-
-[Cloud Firestore データモデル](https://firebase.google.com/docs/firestore/data-model?hl=ja)
 
