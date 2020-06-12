@@ -34,9 +34,3 @@ testと同様の構造で任意の値でroomsドキュメントを数件追加�
 ## Commit
 
 [Step 5. Rooms](https://github.com/knightso/shiz-firebase-handson/commit/2d1047884686921645ad439499694d7356fa6d50)
-
-[public/index.html](https://github.com/knightso/shiz-firebase-handson/commit/2d1047884686921645ad439499694d7356fa6d50#diff-528c3923d718a8860f5d8c05c3931c55)
-
-[public/app.js](https://github.com/knightso/shiz-firebase-handson/commit/2d1047884686921645ad439499694d7356fa6d50#diff-4fb0e45f4ba6881335591c2d8331b72b)
-
-
