@@ -67,6 +67,9 @@ Cloud Shell上で起動した場合は、Cloud Shell右上の「ウェブでプ�
 
 ![スクリーンショット 2020-06-09 15 35 43](https://user-images.githubusercontent.com/3641638/84114448-52756480-aa67-11ea-9298-63b4eb260f56.png)
 
+## アプリ修正
+
+[Step 3. Creating WEB App](https://github.com/knightso/shiz-firebase-handson/commit/344c0c4e8238ae4777ec56c15778bf2472db74ca)
 
 
 
