@@ -18,6 +18,6 @@ Firestoreのroomsコレクションにmessagesサブコレクションを追加�
 
 ## Commits
 
-[Step 6. Messages](https://github.com/knightso/shiz-firebase-handson/commit/1db929e9c8ed1e1fda2e12716bfafc4601ad411d)
+[Step 6. Messages](https://github.com/knightso/shiz-firebase-handson/commit/bf2385c50a775412abe0355bfdd2ce8ff5f11e61)
 
 
