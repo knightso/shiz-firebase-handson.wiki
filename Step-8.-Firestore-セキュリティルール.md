@@ -20,7 +20,7 @@ Firestoreコンソール左メニュー「開発」→「Database」を選択し
 
 ## Commit
 
-[Step 8. Security Rules](https://github.com/knightso/shiz-firebase-handson/commit/b2b9af76011892efb248a7b175bbd0002601cc14)
+[Step 8. Security Rules](https://github.com/knightso/shiz-firebase-handson/commit/e955d129e858bc5154bf424043d75dc7683df2c5)
 
 
 ## セキュリティルールデプロイ
