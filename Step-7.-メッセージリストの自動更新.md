@@ -2,5 +2,5 @@
 
 ## Commit
 
-[Step 7. Realtime Listner](https://github.com/knightso/shiz-firebase-handson/commit/d4e94c500b9e7cfd2b717e729dc103dd912ba43a)
+[Step 7. Realtime Listner](https://github.com/knightso/shiz-firebase-handson/commit/5f69d096cc4a84f51a4e96db1ba29ef3bc367405)
 
