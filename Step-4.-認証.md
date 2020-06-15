@@ -20,7 +20,7 @@ Firebaseコンソール左メニューから「開発」→「Authentiation」�
 
 ## Commit
 
-[Step 4. Authentication](https://github.com/knightso/shiz-firebase-handson/commit/a1eeef245948a43de61c5c6096ecc102fc5c8b5f)
+[Step 4. Authentication](https://github.com/knightso/shiz-firebase-handson/commit/0b7aa0dc44c994044887d13be61b6b6f571dcbd8)
 
 ## 注意：Cloud Shell上ローカルサーバーでのテスト
 
